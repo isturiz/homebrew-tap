@@ -8,7 +8,17 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  # The same everywhere, and slow where Homebrew has to build its own tools, as on Intel Macs.
+  syntax:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      # Also puts this repository where Homebrew looks for taps.
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew test-bot --only-tap-syntax
+      - run: brew audit --strict --online --tap=isturiz/tap
+
+  install:
     strategy:
       fail-fast: false
       matrix:
@@ -16,14 +26,11 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     steps:
-      # Also puts this repository where Homebrew looks for taps.
       - uses: Homebrew/actions/setup-homebrew@main
-      - run: brew test-bot --only-tap-syntax
       - name: Install and test every formula
         run: |
           for file in "$(brew --repository isturiz/tap)"/Formula/*.rb; do
               name="isturiz/tap/$(basename "$file" .rb)"
               brew install "$name"
-              brew audit --strict --online "$name"
               brew test "$name"
           done
