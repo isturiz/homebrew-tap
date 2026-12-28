@@ -1,7 +1,6 @@
 class Zoxblood < Formula
   desc "Smarter cd command: zoxide in Blood"
   homepage "https://github.com/isturiz/zoxblood"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
