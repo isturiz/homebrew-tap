@@ -7,23 +7,23 @@ class Zoxblood < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.0/zoxblood-aarch64-apple-darwin.tar.gz"
-      sha256 "b2abbe51344cb8965977f191d81f2c43be16c2420242baa6280e003dcbfbfe3a"
+      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.1/zoxblood-aarch64-apple-darwin.tar.gz"
+      sha256 "71d9e0bb10f1770e087fac9bb76c8efb33eaa2755290cd5d3db72d6c9e0d8193"
     end
     on_intel do
-      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.0/zoxblood-x86_64-apple-darwin.tar.gz"
-      sha256 "e32ae8f94989a33d8d6529744f2e51cd5b5da743bc0732124f4fab89f93b3b2d"
+      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.1/zoxblood-x86_64-apple-darwin.tar.gz"
+      sha256 "ef88d8c6a3c4cead1a34a39156a41896c668ec4a6235b7abfcf132b42b19738b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.0/zoxblood-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b44b70f20f605cc81ce589eb869dc16999b8924446ca6277e09e641a8f5347c1"
+      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.1/zoxblood-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "bd8b8adcb774a18480e4e4bc43963aab70ffc4f3ad490de65554a0abab5c44fe"
     end
     on_intel do
-      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.0/zoxblood-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1b19ab48413650e8506bdebffbf83527ddab295a880a3c99e0e2e6b5ee3fc638"
+      url "https://github.com/isturiz/zoxblood/releases/download/v0.1.1/zoxblood-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c9bdc1af6a30f5bae0fac93e22b6e9770be3bf640eddd5d0791324e64915fcea"
     end
   end
 
