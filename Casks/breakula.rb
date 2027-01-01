@@ -1,6 +1,6 @@
 cask "breakula" do
-  version "0.1.3"
-  sha256 "61f934f9d04e6acb5b3a80a91b43e9f0144925a6f96287ada61c53585bea88bd"
+  version "0.1.4"
+  sha256 "eac39c9f714a1c35ea0ea0a98459268ee1241d12aeeb37ed9f5e9ac1f41f7944"
 
   url "https://github.com/isturiz/breakula/releases/download/v#{version}/Breakula-#{version}.zip"
   name "Breakula"
