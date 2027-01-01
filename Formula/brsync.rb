@@ -7,23 +7,23 @@ class Brsync < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/isturiz/brsync/releases/download/v0.1.0/brsync-aarch64-apple-darwin.tar.gz"
-      sha256 "4e11e38e44b92eaa62e07c408969b0b70a25310d3dd3c4c76de33a0c177b2309"
+      url "https://github.com/isturiz/brsync/releases/download/v0.1.1/brsync-aarch64-apple-darwin.tar.gz"
+      sha256 "3b358dcfa5d7bf1537fdaef0f913468de7b328baafd519ac00dae6a24a9b0120"
     end
     on_intel do
-      url "https://github.com/isturiz/brsync/releases/download/v0.1.0/brsync-x86_64-apple-darwin.tar.gz"
-      sha256 "a8c26f62c3a65386e4c5a47e28ce8a39bde02589d39ca1e4a64cc1626b1defaf"
+      url "https://github.com/isturiz/brsync/releases/download/v0.1.1/brsync-x86_64-apple-darwin.tar.gz"
+      sha256 "282b9908770daa2e47e41e35c9e21c3d5415db1eb1aea2b11510f74c98ac0bf3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/isturiz/brsync/releases/download/v0.1.0/brsync-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d49fbcc38f14b6e92f9050e158c9b2582b8ccea9db566231153e54c5ef7faf31"
+      url "https://github.com/isturiz/brsync/releases/download/v0.1.1/brsync-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2079b46b94e0088195affc08e9e40c2be68d5b3bfc450f0ad71f7cd004a6bfcb"
     end
     on_intel do
-      url "https://github.com/isturiz/brsync/releases/download/v0.1.0/brsync-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5705ccf73b762f0007322ba4e1f52a0b148466e09138f4598e0752b697c2c4b9"
+      url "https://github.com/isturiz/brsync/releases/download/v0.1.1/brsync-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "dd6cebca059008c8d61ee4d1c51acbd868b7a9d448e84cc4b23869d08b246363"
     end
   end
 
