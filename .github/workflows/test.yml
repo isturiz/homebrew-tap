@@ -41,3 +41,4 @@ jobs:
               brew install --cask "isturiz/tap/$(basename "$file" .rb)"
           done
           codesign --verify --strict /Applications/Breakula.app
+          codesign --verify --strict /Applications/Shotato.app

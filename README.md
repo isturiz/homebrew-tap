@@ -6,6 +6,7 @@ A [Homebrew](https://brew.sh) tap, for macOS and Linux.
 brew install isturiz/tap/zoxblood
 brew install isturiz/tap/brsync
 brew install --cask isturiz/tap/breakula
+brew install --cask isturiz/tap/shotato
 ```
 
 | Formula | |
@@ -16,3 +17,4 @@ brew install --cask isturiz/tap/breakula
 | Cask | |
 |---|---|
 | [`breakula`](https://github.com/isturiz/breakula) | reminds you of breaks, from the menu bar of macOS |
+| [`shotato`](https://github.com/isturiz/shotato) | takes screenshots and records the screen, from the menu bar of macOS |
